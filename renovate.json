@@ -1,0 +1,6 @@
+{
+  "packageRules": [{
+    "allowedVersions": "<{{major}}.{{minor}}.{{add patch 1}}",
+    "matchPackageNames": ["*"]
+  }]
+}
